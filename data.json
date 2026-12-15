@@ -1,0 +1,44 @@
+{
+ "updated": "2026-12-15",
+ "families": 35,
+ "distributed": 7000,
+ "waiting": 27,
+ "received": null,
+ "fees": null,
+ "campaigns": [
+  {
+   "code": "PRJ-2026-002",
+   "date": "2026-12-15",
+   "status": "active",
+   "unit": 0,
+   "done": 0,
+   "pending": 27,
+   "amount": 0,
+   "owner": {
+    "ar": "أم مصطفى",
+    "en": "Um Mustafa"
+   }
+  },
+  {
+   "code": "PRJ-2026-001",
+   "date": "2026-12-12",
+   "status": "completed",
+   "unit": 200,
+   "done": 35,
+   "pending": 0,
+   "amount": 7000,
+   "owner": {
+    "ar": "ناصر - أبو إبراهيم",
+    "en": "Nasser - Abu Ibrahim"
+   }
+  }
+ ],
+ "moves": [
+  {
+   "date": "2026-12-12",
+   "code": "PRJ-2026-001",
+   "n": 35,
+   "amount": 7000
+  }
+ ]
+}
