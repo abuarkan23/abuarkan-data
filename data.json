@@ -14,6 +14,8 @@
    "done": 0,
    "pending": 30,
    "amount": 0,
+   "target": 30,
+   "funded": null,
    "owner": {
     "ar": "أم مصطفى",
     "en": "Um Mustafa"
@@ -27,6 +29,8 @@
    "done": 35,
    "pending": 0,
    "amount": 7000,
+   "target": 35,
+   "funded": null,
    "owner": {
     "ar": "ناصر - أبو إبراهيم",
     "en": "Nasser - Abu Ibrahim"
