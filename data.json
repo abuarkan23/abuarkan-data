@@ -15,10 +15,34 @@
    "pending": 30,
    "amount": 0,
    "target": 30,
-   "funded": null,
+   "funded": 30,
    "owner": {
     "ar": "أم مصطفى",
     "en": "Um Mustafa"
+   },
+   "money": {
+    "received": {
+     "USD": 550
+    },
+    "admin": {
+     "USD": 27.5
+    },
+    "exchange": {
+     "USD": 22
+    },
+    "net": 157657.5,
+    "rest": 151657.5,
+    "entries": [
+     {
+      "date": "2026-12-17",
+      "amount": 550,
+      "cur": "USD",
+      "admin_pct": 5,
+      "exchange_pct": 4,
+      "rate": 315,
+      "net": 157657.5
+     }
+    ]
    }
   },
   {
