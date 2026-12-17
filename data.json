@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "families": 35,
  "distributed": 7000,
- "waiting": 28,
+ "waiting": 30,
  "received": null,
  "fees": null,
  "campaigns": [
@@ -12,7 +12,7 @@
    "status": "active",
    "unit": 200,
    "done": 0,
-   "pending": 28,
+   "pending": 30,
    "amount": 0,
    "owner": {
     "ar": "أم مصطفى",
