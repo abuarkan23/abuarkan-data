@@ -2,10 +2,25 @@
  "updated": "2026-12-18",
  "families": 35,
  "distributed": 7000,
- "waiting": 30,
+ "waiting": 31,
  "received": null,
  "fees": null,
  "campaigns": [
+  {
+   "code": "PRJ-2026-003",
+   "date": "2026-12-18",
+   "status": "active",
+   "unit": 200,
+   "done": 0,
+   "pending": 1,
+   "amount": 0,
+   "target": 30,
+   "funded": 0,
+   "owner": {
+    "ar": "PRJ-2026-003",
+    "en": "PRJ-2026-003"
+   }
+  },
   {
    "code": "PRJ-2026-002",
    "date": "2026-12-15",
