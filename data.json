@@ -2,7 +2,7 @@
  "updated": "2026-12-18",
  "families": 35,
  "distributed": 7000,
- "waiting": 31,
+ "waiting": 32,
  "received": null,
  "fees": null,
  "campaigns": [
@@ -12,7 +12,7 @@
    "status": "active",
    "unit": 200,
    "done": 0,
-   "pending": 1,
+   "pending": 2,
    "amount": 0,
    "target": 30,
    "funded": 0,
