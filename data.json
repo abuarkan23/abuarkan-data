@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "families": 35,
  "distributed": 7000,
  "waiting": 30,
@@ -15,23 +15,23 @@
    "pending": 30,
    "amount": 0,
    "target": 30,
-   "funded": 7,
+   "funded": 18,
    "owner": {
     "ar": "أم مصطفى",
     "en": "Um Mustafa"
    },
    "money": {
     "received": {
-     "USD": 550
+     "USD": 1265
     },
     "admin": {
-     "USD": 27.5
+     "USD": 63.25
     },
     "exchange": {
-     "USD": 22
+     "USD": 50.6
     },
-    "net": 1576.58,
-    "rest": 176.58,
+    "net": 3626.13,
+    "rest": 26.13,
     "entries": [
      {
       "date": "2026-12-17",
@@ -41,6 +41,15 @@
       "exchange_pct": 4,
       "rate": 3.15,
       "net": 1576.58
+     },
+     {
+      "date": "2026-12-18",
+      "amount": 715,
+      "cur": "USD",
+      "admin_pct": 5,
+      "exchange_pct": 4,
+      "rate": 3.15,
+      "net": 2049.55
      }
     ]
    }
